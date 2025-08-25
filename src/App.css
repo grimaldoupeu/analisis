@@ -1,0 +1,281 @@
+/* Estilos personalizados para la aplicación de estadística */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Estilos para las tarjetas */
+.MuiCard-root {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 16px;
+}
+
+.MuiCard-root:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Estilos para la tabla */
+.MuiTableContainer-root {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.MuiTableHead-root .MuiTableRow-root {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+}
+
+.MuiTableBody-root .MuiTableRow-root:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.MuiTableBody-root .MuiTableRow-root:hover {
+  background-color: #e3f2fd;
+}
+
+/* Estilos para los botones */
+.MuiButton-contained {
+  border-radius: 25px;
+  text-transform: none;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.3);
+}
+
+.MuiButton-contained:hover {
+  box-shadow: 0 4px 16px rgba(25, 118, 210, 0.4);
+}
+
+/* Estilos para los campos de texto */
+.MuiTextField-root .MuiOutlinedInput-root {
+  border-radius: 8px;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #1976d2;
+}
+
+/* Estilos para los iconos de acción */
+.MuiIconButton-root {
+  transition: all 0.2s ease;
+}
+
+.MuiIconButton-root:hover {
+  transform: scale(1.1);
+}
+
+/* Estilos para las estadísticas */
+.statistic-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-left: 4px solid #1976d2;
+}
+
+/* Estilos para los cuartiles */
+.quartile-q1 {
+  color: #f44336;
+}
+
+.quartile-q2 {
+  color: #ff9800;
+}
+
+.quartile-q3 {
+  color: #4caf50;
+}
+
+/* Estilos para el título principal */
+.main-title {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+/* Estilos para el subtítulo */
+.subtitle {
+  color: #666;
+  font-weight: 400;
+}
+
+/* Estilos para el total de la tabla */
+.total-row {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%) !important;
+  font-weight: bold;
+}
+
+/* Estilos para los resultados */
+.results-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.results-section .MuiGrid-item {
+  margin-bottom: 24px;
+}
+
+/* Estilos específicos para cada tipo de estadística */
+.quartiles-card {
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  border-left: 6px solid #ff9800;
+}
+
+.deciles-card {
+  background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+  border-left: 6px solid #4caf50;
+}
+
+.percentiles-card {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  border-left: 6px solid #9c27b0;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-left: 6px solid #2196f3;
+}
+
+/* Estilos para los deciles individuales */
+.decile-item {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px 8px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.decile-item:hover {
+  background-color: #e8f5e8;
+  border-color: #4caf50;
+  transform: translateY(-2px);
+}
+
+/* Estilos para los percentiles individuales */
+.percentile-item {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px 8px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.percentile-item:hover {
+  background-color: #f3e5f5;
+  border-color: #9c27b0;
+  transform: translateY(-2px);
+}
+
+/* Estilos para los cuartiles individuales */
+.quartile-item {
+  background-color: #fff3e0;
+  border-radius: 12px;
+  padding: 16px 12px;
+  border: 2px solid #ff9800;
+  transition: all 0.2s ease;
+}
+
+.quartile-item:hover {
+  background-color: #ffe0b2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.2);
+}
+
+/* Estilos para el resumen estadístico */
+.summary-item {
+  background-color: #e3f2fd;
+  border-radius: 12px;
+  padding: 16px 12px;
+  border: 2px solid #2196f3;
+  transition: all 0.2s ease;
+}
+
+.summary-item:hover {
+  background-color: #bbdefb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding: 16px;
+  }
+  
+  .MuiTypography-h3 {
+    font-size: 2rem;
+  }
+  
+  .MuiTypography-h5 {
+    font-size: 1.25rem;
+  }
+  
+  .results-section .MuiGrid-item {
+    margin-bottom: 16px;
+  }
+}
+
+/* Estilos para el botón de calcular */
+.calculate-button {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  color: white;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  box-shadow: 0 4px 16px rgba(25, 118, 210, 0.3);
+  transition: all 0.3s ease;
+  margin: 32px 0;
+}
+
+.calculate-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(25, 118, 210, 0.4);
+}
+
+/* Estilos para las alertas */
+.MuiAlert-root {
+  border-radius: 8px;
+  border-left: 4px solid;
+  margin-bottom: 24px;
+}
+
+/* Estilos para el contenedor principal */
+.main-container {
+  padding: 32px 0;
+}
+
+/* Estilos para las tarjetas de entrada */
+.input-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fafafa 100%);
+  border-left: 6px solid #1976d2;
+  margin-bottom: 32px;
+}
+
+/* Estilos para el separador visual */
+.section-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #e0e0e0 50%, transparent 100%);
+  margin: 40px 0;
+  border-radius: 1px;
+}
